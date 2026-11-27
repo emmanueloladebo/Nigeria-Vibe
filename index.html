@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Horizon RP - Next Gen Roleplay</title>
+    <title>Nigeria RP - The Pride of African Roleplay</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
@@ -20,18 +20,18 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: "#D4AF37",
-                        "primary-light": "#F5D77A",
-                        "primary-dark": "#B8860B",
-                        accent: "#7CFF00",
-                        "accent-dark": "#4CAF00",
-                        "background-light": "#121214",
-                        "background-dark": "#050505",
-                        "background-secondary": "#0A0F18",
-                        "surface-dark": "#0A0F18",
-                        "surface-card": "#0F131A",
-                        "gold-glow": "rgba(212, 175, 55, 0.4)",
-                        "green-glow": "rgba(124, 255, 0, 0.4)"
+                        primary: "#00A651",
+                        "primary-light": "#2ECC71",
+                        "primary-dark": "#00703C",
+                        accent: "#FFFFFF",
+                        "accent-dark": "#E0E0E0",
+                        "background-light": "#0A1410",
+                        "background-dark": "#040907",
+                        "background-secondary": "#08120D",
+                        "surface-dark": "#08120D",
+                        "surface-card": "#0D1A13",
+                        "gold-glow": "rgba(0, 166, 81, 0.4)",
+                        "green-glow": "rgba(46, 204, 113, 0.5)"
                     },
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
@@ -39,18 +39,18 @@
                         body: ['Poppins', 'sans-serif'],
                     },
                     boxShadow: {
-                        'gold': '0 0 20px rgba(212, 175, 55, 0.3)',
-                        'gold-hover': '0 0 35px rgba(212, 175, 55, 0.5)',
-                        'green': '0 0 20px rgba(124, 255, 0, 0.3)',
-                        'green-hover': '0 0 35px rgba(124, 255, 0, 0.5)',
-                        'card-hover': '0 10px 40px -10px rgba(212, 175, 55, 0.2)',
+                        'gold': '0 0 20px rgba(0, 166, 81, 0.4)',
+                        'gold-hover': '0 0 35px rgba(0, 166, 81, 0.6)',
+                        'green': '0 0 20px rgba(46, 204, 113, 0.4)',
+                        'green-hover': '0 0 35px rgba(46, 204, 113, 0.6)',
+                        'card-hover': '0 10px 40px -10px rgba(0, 166, 81, 0.25)',
                     },
                     backgroundImage: {
-                        'gradient-gold': 'linear-gradient(135deg, #F5D77A 0%, #D4AF37 100%)',
-                        'gradient-green': 'linear-gradient(135deg, #7CFF00 0%, #4CAF00 100%)',
-                        'gradient-bg': 'linear-gradient(to bottom, #050505, #0A0F18)',
-                        'grid-pattern': "linear-gradient(to right, #1f1f1f 1px, transparent 1px), linear-gradient(to bottom, #1f1f1f 1px, transparent 1px)",
-                        'gold-gradient': "linear-gradient(135deg, #FFE29F 0%, #FFA99F 0%, #FFC554 40%, #D4AF37 100%)",
+                        'gradient-gold': 'linear-gradient(135deg, #2ECC71 0%, #00A651 100%)',
+                        'gradient-green': 'linear-gradient(135deg, #00E676 0%, #00A651 100%)',
+                        'gradient-bg': 'linear-gradient(to bottom, #040907, #08120D)',
+                        'grid-pattern': "linear-gradient(to right, #1a3325 1px, transparent 1px), linear-gradient(to bottom, #1a3325 1px, transparent 1px)",
+                        'gold-gradient': "linear-gradient(135deg, #00E676 0%, #2ECC71 40%, #00A651 100%)",
                     }
                 },
             },
@@ -66,50 +66,50 @@
         }
 
         ::-webkit-scrollbar-thumb {
-            background: #333;
+            background: #1a3325;
             border-radius: 4px;
         }
 
         ::-webkit-scrollbar-thumb:hover {
-            background: #D4AF37;
+            background: #00A651;
         }
 
         .glass-panel {
-            background: rgba(10, 15, 24, 0.6);
+            background: rgba(8, 18, 13, 0.6);
             backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.2);
+            border: 1px solid rgba(0, 166, 81, 0.25);
         }
 
         .glass-card {
-            background: linear-gradient(180deg, rgba(20, 25, 35, 0.6) 0%, rgba(10, 15, 24, 0.3) 100%);
+            background: linear-gradient(180deg, rgba(13, 26, 19, 0.6) 0%, rgba(8, 18, 13, 0.3) 100%);
             backdrop-filter: blur(10px);
-            border: 1px solid rgba(212, 175, 55, 0.2);
+            border: 1px solid rgba(0, 166, 81, 0.2);
             transition: all 0.3s ease;
         }
 
         .glass-card:hover {
-            border-color: rgba(212, 175, 55, 0.6);
+            border-color: rgba(0, 166, 81, 0.6);
             transform: translateY(-4px);
-            box-shadow: 0 0 20px rgba(212, 175, 55, 0.15);
+            box-shadow: 0 0 20px rgba(0, 166, 81, 0.2);
         }
 
         .text-gradient-gold {
-            background: linear-gradient(to right, #F5D77A, #D4AF37);
+            background: linear-gradient(to right, #2ECC71, #00A651);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
 
         .text-glow {
-            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+            text-shadow: 0 0 20px rgba(0, 166, 81, 0.4);
         }
 
         .btn-green-glow {
-            box-shadow: 0 0 15px rgba(124, 255, 0, 0.3);
+            box-shadow: 0 0 15px rgba(0, 230, 118, 0.4);
         }
 
         .btn-green-glow:hover {
-            box-shadow: 0 0 25px rgba(124, 255, 0, 0.5);
+            box-shadow: 0 0 25px rgba(0, 230, 118, 0.6);
         }
 
         .bg-grid-fade {
@@ -123,22 +123,29 @@
 <body
     class="bg-background-dark dark:bg-background-dark text-slate-100 font-sans min-h-screen flex flex-col overflow-x-hidden selection:bg-primary selection:text-black">
 
-    <nav class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-[#D4AF37]/20">
+    <!-- Nigerian Flag Accent -->
+    <div class="fixed top-0 left-0 right-0 z-[60] h-1 flex">
+        <div class="flex-1 bg-[#008751]"></div>
+        <div class="flex-1 bg-white"></div>
+        <div class="flex-1 bg-[#008751]"></div>
+    </div>
+
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-[#00A651]/30 mt-1">
         <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
             <div class="flex items-center gap-3 group cursor-pointer" onclick="window.location.href='index.html'">
-                <img src="asset/horizon.png" alt="Horizon RP Logo"
+                <img src="asset/horizon.png" alt="Nigeria RP Logo"
                     class="h-20 w-auto transition-transform duration-300 group-hover:scale-110">
             </div>
             <div class="hidden md:flex items-center gap-8">
-                <a class="text-sm font-medium text-[#F5D77A]/80 hover:text-[#7CFF00] hover:shadow-[0_2px_0_0_#7CFF00] transition-all pb-1"
+                <a class="text-sm font-medium text-[#2ECC71]/80 hover:text-white hover:shadow-[0_2px_0_0_#00E676] transition-all pb-1"
                     href="index.html">Home</a>
-                <a class="text-sm font-medium text-[#F5D77A]/80 hover:text-[#7CFF00] hover:shadow-[0_2px_0_0_#7CFF00] transition-all pb-1"
+                <a class="text-sm font-medium text-[#2ECC71]/80 hover:text-white hover:shadow-[0_2px_0_0_#00E676] transition-all pb-1"
                     href="#about">Features</a>
-                <a class="text-sm font-medium text-[#F5D77A]/80 hover:text-[#7CFF00] hover:shadow-[0_2px_0_0_#7CFF00] transition-all pb-1"
+                <a class="text-sm font-medium text-[#2ECC71]/80 hover:text-white hover:shadow-[0_2px_0_0_#00E676] transition-all pb-1"
                     href="rules.html">Rules</a>
-                <a class="text-sm font-medium text-[#F5D77A]/80 hover:text-[#7CFF00] hover:shadow-[0_2px_0_0_#7CFF00] transition-all pb-1"
+                <a class="text-sm font-medium text-[#2ECC71]/80 hover:text-white hover:shadow-[0_2px_0_0_#00E676] transition-all pb-1"
                     href="commands.html">Commands</a>
-                <a class="text-sm font-medium text-[#F5D77A]/80 hover:text-[#7CFF00] hover:shadow-[0_2px_0_0_#7CFF00] transition-all pb-1"
+                <a class="text-sm font-medium text-[#2ECC71]/80 hover:text-white hover:shadow-[0_2px_0_0_#00E676] transition-all pb-1"
                     href="https://discord.gg/dGEu7GQv" target="_blank">Discord</a>
             </div>
             <button id="play-now-header"
@@ -175,7 +182,7 @@
 
             <div class="pt-12 w-full max-w-xs">
                 <button id="mobile-play-now"
-                    class="w-full bg-[#7CFF00] text-black font-black py-5 px-10 rounded-2xl shadow-[0_0_30px_rgba(124,255,0,0.4)] flex items-center justify-center gap-3 text-xl tracking-tighter hover:scale-105 transition-transform uppercase">
+                    class="w-full bg-[#00E676] text-black font-black py-5 px-10 rounded-2xl shadow-[0_0_30px_rgba(0,230,118,0.5)] flex items-center justify-center gap-3 text-xl tracking-tighter hover:scale-105 transition-transform uppercase">
                     <span class="material-symbols-outlined text-3xl">play_arrow</span>
                     PLAY NOW
                 </button>
@@ -189,7 +196,7 @@
                 class="absolute inset-0 bg-gradient-to-b from-background-dark/90 via-background-dark/70 to-background-dark z-10">
             </div>
             <div
-                class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(212,175,55,0.15)_0%,rgba(0,0,0,0)_70%)] z-10">
+                class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,166,81,0.18)_0%,rgba(0,0,0,0)_70%)] z-10">
             </div>
             <video class="w-full h-full object-cover opacity-60" autoplay loop muted playsinline
                 style="filter: grayscale(40%) contrast(1.1);">
@@ -199,17 +206,17 @@
         <div class="relative z-20 container mx-auto px-6 pt-20 flex flex-col items-center text-center">
             <div
                 class="mb-6 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/30 text-primary-light text-xs font-bold tracking-wider uppercase backdrop-blur-sm animate-pulse">
-                <span class="w-2 h-2 rounded-full bg-accent shadow-[0_0_10px_rgba(124,255,0,0.8)]"></span>
-                Beta Season 1 Coming Soon
+                <span class="w-2 h-2 rounded-full bg-accent shadow-[0_0_10px_rgba(0,230,118,0.9)]"></span>
+                Season 1 — Live Now
             </div>
             <h1
                 class="font-display font-black text-5xl md:text-7xl lg:text-8xl leading-tight text-white mb-6 tracking-tight drop-shadow-2xl uppercase">
-                A NEW STANDARD <br />
-                <span class="text-gradient-gold text-glow">FOR ROLEPLAY</span>
+                THE PRIDE OF <br />
+                <span class="text-gradient-gold text-glow">AFRICAN ROLEPLAY</span>
             </h1>
             <p class="font-body text-gray-300 text-lg md:text-xl max-w-2xl mb-10 leading-relaxed font-light">
-                Experience the next evolution of SA-MP gaming. Build your empire, enforce the law, or rule the
-                underground in Horizon RP.
+                Welcome to Nigeria RP — where Lagos streets meet San Andreas. Build your empire, chase your hustle,
+                and write your legacy in the most immersive Nigerian roleplay experience.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
                 <button id="copy-ip-btn"
@@ -238,7 +245,7 @@
                                     class="text-gray-500 text-sm font-sans">/ 500</span></p>
                         </div>
                     </div>
-                    <div class="h-2 w-2 rounded-full bg-accent shadow-[0_0_10px_#7CFF00]"></div>
+                    <div class="h-2 w-2 rounded-full bg-[#00E676] shadow-[0_0_10px_#00E676]"></div>
                 </div>
                 <div
                     class="glass-panel rounded-xl p-4 flex items-center justify-between hover:border-primary/50 transition-colors group">
@@ -252,7 +259,7 @@
                             <p class="text-xl font-display font-bold text-white">Online</p>
                         </div>
                     </div>
-                    <div class="h-2 w-2 rounded-full bg-accent shadow-[0_0_10px_#7CFF00]"></div>
+                    <div class="h-2 w-2 rounded-full bg-[#00E676] shadow-[0_0_10px_#00E676]"></div>
                 </div>
                 <div
                     class="glass-panel rounded-xl p-4 flex items-center justify-between hover:border-primary/50 transition-colors group">
@@ -280,12 +287,12 @@
             <div class="flex flex-col lg:flex-row gap-12 items-center mb-24 py-10">
                 <div class="flex-1 space-y-6 text-center lg:text-left">
                     <h2 class="font-display text-4xl md:text-5xl font-bold text-white leading-tight uppercase">
-                        Define Your Legacy in <br /> <span class="text-gradient-gold">Horizon City</span>
+                        Define Your Legacy in <br /> <span class="text-gradient-gold">Nigeria RP</span>
                     </h2>
                     <p class="font-body text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                        Horizon RP redefines the boundaries of the classic game. We've rebuilt the core mechanics to
-                        support complex legal systems, underground racing circuits, and dynamic faction wars. Your story
-                        isn't just played; it's lived.
+                        Nigeria RP brings the energy, culture, and hustle of the streets to life. From the markets of
+                        Lagos to the corporate towers of Victoria Island, every corner tells a story. Whether you're a
+                        law enforcer, a business mogul, or the king of the underground — your journey starts here.
                     </p>
                     <div class="flex justify-center lg:justify-start">
                         <a class="inline-flex items-center gap-2 text-primary hover:text-accent font-bold transition-colors group"
@@ -380,8 +387,8 @@
                         </h2>
                         <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 uppercase font-display">VIP
                             Memberships</h1>
-                        <p class="text-slate-400 max-w-2xl mx-auto">Enhance your roleplay experience with exclusive
-                            perks. All donations go directly towards server hosting and development.</p>
+                        <p class="text-slate-400 max-w-2xl mx-auto">Elevate your Nigeria RP experience with exclusive
+                            perks. Every donation goes directly towards server hosting, development, and community events.</p>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
                         <!-- Bronze VIP -->
@@ -446,7 +453,7 @@
                         </div>
                         <!-- Gold VIP -->
                         <div
-                            class="glass-card rounded-xl p-6 flex flex-col relative group transition-all duration-300 transform hover:-translate-y-2 border-primary/60 shadow-[0_0_25px_rgba(212,175,55,0.15)]">
+                            class="glass-card rounded-xl p-6 flex flex-col relative group transition-all duration-300 transform hover:-translate-y-2 border-primary/60 shadow-[0_0_25px_rgba(0,166,81,0.2)]">
                             <div
                                 class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-black text-[10px] font-bold px-3 py-1 rounded-full shadow-lg shadow-primary/30 uppercase tracking-widest z-10">
                                 MOST POPULAR
@@ -474,7 +481,7 @@
                                 </li>
                             </ul>
                             <button
-                                class="btn-purchase w-full py-3 rounded-lg bg-gradient-to-r from-primary to-[#b8860b] text-black font-bold hover:brightness-110 shadow-lg shadow-primary/25 transition-all uppercase text-xs"
+                                class="btn-purchase w-full py-3 rounded-lg bg-gradient-to-r from-primary to-[#00703C] text-black font-bold hover:brightness-110 shadow-lg shadow-primary/25 transition-all uppercase text-xs"
                                 data-tier="Gold" data-price="4000">
                                 Purchase Gold
                             </button>
@@ -521,7 +528,7 @@
                         <div>
                             <h2 class="text-sm font-bold uppercase tracking-widest text-primary mb-2 font-display">
                                 Gallery</h2>
-                            <h1 class="text-4xl font-bold text-white uppercase font-display">Life in Horizon</h1>
+                            <h1 class="text-4xl font-bold text-white uppercase font-display">Life in Nigeria RP</h1>
                         </div>
                         <a href="#"
                             class="flex items-center gap-2 text-sm font-medium text-slate-300 hover:text-primary transition-colors group">
@@ -540,8 +547,8 @@
                                 style="background-image: url('image.gif');"></div>
                             <div class="absolute bottom-0 left-0 p-6 z-20">
                                 <span
-                                    class="inline-block px-2 py-1 bg-accent/10 backdrop-blur-md border border-accent/40 rounded text-xs text-accent font-bold mb-2 shadow-[0_0_10px_rgba(124,255,0,0.2)] uppercase">Event</span>
-                                <h3 class="text-xl font-bold text-white uppercase font-display">Horizon Street Racing
+                                    class="inline-block px-2 py-1 bg-accent/10 backdrop-blur-md border border-accent/40 rounded text-xs text-accent font-bold mb-2 shadow-[0_0_10px_rgba(255,255,255,0.15)] uppercase">Event</span>
+                                <h3 class="text-xl font-bold text-white uppercase font-display">Lagos Street Racing
                                 </h3>
                             </div>
                         </div>
@@ -553,7 +560,7 @@
                             <div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105 min-h-[250px]"
                                 style="background-image: url('image.jpg');"></div>
                             <div class="absolute bottom-0 left-0 p-4 z-20">
-                                <h3 class="text-sm font-bold text-white uppercase font-display">Underground Deals</h3>
+                                <h3 class="text-sm font-bold text-white uppercase font-display">Underground Connect</h3>
                             </div>
                         </div>
                         <div
@@ -577,7 +584,7 @@
                             <div class="absolute bottom-0 left-0 p-6 z-20">
                                 <span
                                     class="inline-block px-2 py-1 bg-primary/20 backdrop-blur-md border border-primary/40 rounded text-xs text-primary font-bold mb-2 uppercase">Roleplay</span>
-                                <h3 class="text-lg font-bold text-white uppercase font-display">Pacific Bank Heist</h3>
+                                <h3 class="text-lg font-bold text-white uppercase font-display">Central Bank Heist</h3>
                             </div>
                         </div>
                     </div>
@@ -595,8 +602,9 @@
                         <div class="flex-1">
                             <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 uppercase font-display">Your Story
                                 Starts Here</h2>
-                            <p class="text-slate-300 text-lg mb-6">Join our growing community on the most immersive
-                                SA-MP server. Get support, find a faction, and make new friends.</p>
+                            <p class="text-slate-300 text-lg mb-6">Join thousands of players across Nigeria and Africa
+                                on the most immersive roleplay server. Find your faction, make your name, and build
+                                something legendary.</p>
                             <div class="flex items-center justify-center md:justify-start gap-4 mb-2">
                                 <div class="flex -space-x-3">
                                     <div
@@ -645,7 +653,7 @@
             <div class="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
                 <div class="flex items-center gap-2">
                     <span class="material-symbols-outlined text-primary">rocket_launch</span>
-                    <span class="font-display font-bold text-white tracking-wider uppercase">HORIZON<span
+                    <span class="font-display font-bold text-white tracking-wider uppercase">NIGERIA<span
                             class="text-primary">RP</span></span>
                 </div>
                 <div class="flex flex-wrap justify-center gap-8">
@@ -671,10 +679,10 @@
             </div>
             <div
                 class="text-center md:text-left pt-8 border-t border-primary/10 flex flex-col md:flex-row justify-between items-center opacity-60">
-                <p class="text-gray-600 text-[10px] uppercase tracking-widest font-light">© 2026 Horizon Roleplay. Not
+                <p class="text-gray-600 text-[10px] uppercase tracking-widest font-light">© 2026 Nigeria Roleplay. Not
                     affiliated with Rockstar Games or Take-Two Interactive.</p>
-                <p class="text-gray-600 text-[10px] uppercase tracking-widest font-light mt-2 md:mt-0">Built for the
-                    Ultimate Experience</p>
+                <p class="text-gray-600 text-[10px] uppercase tracking-widest font-light mt-2 md:mt-0">Proudly Built in
+                    Nigeria</p>
             </div>
         </div>
     </footer>
@@ -804,7 +812,7 @@
                     btn.addEventListener('click', (e) => {
                         e.preventDefault();
                         navigator.clipboard.writeText(serverIp).then(() => {
-                            alert('Horizon RP IP Copied: ' + serverIp);
+                            alert('Nigeria RP IP Copied: ' + serverIp);
                         });
                     });
                 }
@@ -873,7 +881,7 @@
                 mobilePlay.addEventListener('click', () => {
                     closeMenu();
                     navigator.clipboard.writeText(serverIp).then(() => {
-                        alert('Horizon RP IP Copied: ' + serverIp);
+                        alert('Nigeria RP IP Copied: ' + serverIp);
                     });
                 });
             }
